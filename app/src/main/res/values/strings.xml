@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">الخدمات الفنية</string>
+    <string name="directorate_title">مديرية الخدمات الفنية</string>
+    <string name="directorate_subtitle">بوابة التصنيف وتحديد تجهيزات الأقسام</string>
+    <string name="selection_card_title">بيانات الطلب الفني</string>
+    <string name="selection_card_description">اختر القسم المعني ونوع الجهاز المطلوب لإتمام التوصيف</string>
+    <string name="label_department">القسم</string>
+    <string name="placeholder_department">اختر القسم…</string>
+    <string name="label_device_type">نوع الجهاز</string>
+    <string name="placeholder_device_type">اختر نوع الجهاز…</string>
+    <string name="dept_maintenance">صيانة</string>
+    <string name="dept_electricity">كهربا</string>
+    <string name="dept_topography">طبوغرافيا</string>
+    <string name="device_laptop">لابتوب</string>
+    <string name="device_desktop">ديسكتوب</string>
+    <string name="device_printer">طابعة</string>
+    <string name="summary_title">ملخص الاختيار الحالي</string>
+    <string name="summary_unselected">لم يتم التحديد بعد</string>
+    <string name="action_confirm">تأكيد الاختيار</string>
+    <string name="action_reset">إعادة تعيين</string>
+    <string name="confirmation_message">تم اعتماد الطلب: قسم %1$s — جهاز %2$s</string>
+    <string name="cd_header_banner">خلفية هندسية لمديرية الخدمات الفنية</string>
+    <string name="cd_directorate_emblem">شعار مديرية الخدمات الفنية</string>
+    <string name="cd_department_icon">أيقونة القسم</string>
+    <string name="cd_device_icon">أيقونة نوع الجهاز</string>
+    <string name="cd_selected_check">تم الاختيار</string>
+    <string name="status_ready">جاهز للتأكيد</string>
+    <string name="status_incomplete">يرجى إكمال الاختيارين</string>
+</resources>

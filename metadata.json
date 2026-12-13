@@ -1,0 +1,6 @@
+{
+  "name": "الخدمات الفنية",
+  "description": "تطبيق أندرويد حديث لمديرية الخدمات الفنية يتيح اختيار القسم ونوع الجهاز بواجهة عربية متكاملة من اليمين إلى اليسار.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
