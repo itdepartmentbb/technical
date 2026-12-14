@@ -40,4 +40,30 @@
     <string name="reject_request">رفض</string>
     <string name="review_note_hint">ملاحظة القرار (اختياري)</string>
     <string name="request_sent_success">تم إرسال الطلب إلى رئيس القسم المختص بنجاح</string>
+    <string name="dept_maintenance">الصيانة</string>
+    <string name="dept_electricity">الكهرباء</string>
+    <string name="dept_topography">الطبوغرافيا</string>
+    <string name="device_laptop">لابتوب</string>
+    <string name="device_desktop">حاسوب مكتبي</string>
+    <string name="device_printer">طابعة</string>
+
+    <string name="confirmation_message">تم إرسال الطلب بنجاح</string>
+    <string name="directorate_title">مديرية الخدمات الفنية</string>
+    <string name="directorate_subtitle">طلب دعم تقني وصيانة</string>
+    <string name="selection_card_title">بيانات الطلب</string>
+    <string name="selection_card_description">يرجى تحديد القسم ونوع الجهاز</string>
+    <string name="label_department">القسم</string>
+    <string name="placeholder_department">اختر القسم</string>
+    <string name="label_device_type">نوع الجهاز</string>
+    <string name="placeholder_device_type">اختر نوع الجهاز</string>
+    <string name="summary_title">ملخص الطلب</string>
+    <string name="status_ready">جاهز للإرسال</string>
+
+    <string name="cd_header_banner">شعار الترويسة</string>
+    <string name="cd_directorate_emblem">شعار المديرية</string>
+    <string name="cd_department_icon">أيقونة القسم</string>
+    <string name="cd_selected_check">تم الاختيار</string>
+    <string name="cd_device_icon">أيقونة الجهاز</string>
+
+
 </resources>
