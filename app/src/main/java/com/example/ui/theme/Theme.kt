@@ -86,3 +86,14 @@ fun WorkRequestsTheme(
         content = content
     )
 }
+@Composable
+fun TechnicalServices Theme(
+    darkTheme: Boolean =isSystemInDarkTheme(),
+    dynamicColor: Boolean =false,
+    content: @Composable () -> Unit
+    } (
+        WorkRequestsTheme(
+            darkTheme = darkTheme,
+            dynamicColor =dynamicColor,
+            content = content
+            )}
