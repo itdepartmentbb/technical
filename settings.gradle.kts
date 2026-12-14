@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "TechnicalServices"
+rootProject.name = "WorkRequestsPortal"
 
 include(":app")

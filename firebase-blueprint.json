@@ -1,0 +1,137 @@
+{
+  "entities": {
+    "WorkRequest": {
+      "title": "WorkRequest",
+      "description": "An administrative employee request (work mission, leave, medical report, unpaid leave, or other) reviewed by Department Head and Manager.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID of the employee who submitted the request."
+        },
+        "employeeFullName": {
+          "type": "string",
+          "description": "Triple full name of the employee (الاسم الثلاثي)."
+        },
+        "departmentName": {
+          "type": "string",
+          "description": "Department name (اسم الدائرة)."
+        },
+        "requestType": {
+          "type": "string",
+          "enum": [
+            "INDIVIDUAL_MISSION",
+            "DAILY_LEAVE",
+            "HOURLY_LEAVE",
+            "UNPAID_LEAVE",
+            "MEDICAL_REPORT",
+            "GROUP_MISSION",
+            "OTHER"
+          ],
+          "description": "Type of administrative request."
+        },
+        "requestDate": {
+          "type": "string",
+          "description": "Selected date formatted strictly as YYYY-MM-DD."
+        },
+        "startTime": {
+          "type": "string",
+          "description": "Start time in 24-hour HH:mm format."
+        },
+        "endTime": {
+          "type": "string",
+          "description": "End time in 24-hour HH:mm format."
+        },
+        "reason": {
+          "type": "string",
+          "description": "Reason for the request (السبب)."
+        },
+        "notes": {
+          "type": "string",
+          "description": "Optional additional notes (ملاحظات)."
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "PENDING_DEPT_HEAD",
+            "PENDING_MANAGER",
+            "APPROVED",
+            "REJECTED"
+          ],
+          "description": "Workflow approval status."
+        },
+        "deptHeadNote": {
+          "type": "string",
+          "description": "Optional review note from the Department Head."
+        },
+        "managerNote": {
+          "type": "string",
+          "description": "Optional review note from the Manager."
+        },
+        "createdByEmail": {
+          "type": "string",
+          "description": "Email address of the submitter."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when created (FieldValue.serverTimestamp())."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when last updated (FieldValue.serverTimestamp())."
+        },
+        "deptHeadReviewedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when reviewed by Department Head (FieldValue.serverTimestamp())."
+        },
+        "managerReviewedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when reviewed by Manager (FieldValue.serverTimestamp())."
+        }
+      },
+      "required": [
+        "userId",
+        "employeeFullName",
+        "departmentName",
+        "requestType",
+        "requestDate",
+        "startTime",
+        "endTime",
+        "reason",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "AdminRole": {
+      "title": "AdminRole",
+      "description": "Authorized organization administrator marker.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Admin Firebase UID."
+        }
+      },
+      "required": ["uid"]
+    }
+  },
+  "firestore": {
+    "/work_requests/{requestId}": {
+      "schema": {
+        "$ref": "#/entities/WorkRequest"
+      },
+      "description": "Administrative requests submitted by employees and routed to department heads and managers."
+    },
+    "/admins/{adminId}": {
+      "schema": {
+        "$ref": "#/entities/AdminRole"
+      },
+      "description": "Read-only lookup collection for elevated organization admins."
+    }
+  }
+}
